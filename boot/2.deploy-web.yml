@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: boot-app
+  name: boot-deploy
   namespace: delivery
 spec:
   replicas: 2

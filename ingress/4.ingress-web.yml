@@ -16,3 +16,10 @@ spec:
             name: boot-svc
             port: 
               number: 10000 #service 포트 노출
+      - pathType: Prefix
+        path: / # 해당하는 서비스 연결
+        backend:
+          service:
+            name: react-svc
+            port: 
+              number: 80 #service 포트 노출
